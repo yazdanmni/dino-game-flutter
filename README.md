@@ -59,7 +59,7 @@ The game was designed to provide a simple, enjoyable, and optimized experience a
   </a>
 
   <a href="https://flame-engine.org/">
-    <img src="[https://flame-engine.org/img/logo.png](https://flame-engine.org/assets/images/corner-logo.png)" width="60"/>
+    <img src="[[https://flame-engine.org/img/logo.png](https://flame-engine.org/assets/images/corner-logo.png)](https://user-images.githubusercontent.com/6718144/101553774-3bc7b000-39ad-11eb-8a6a-de2daa31bd64.png)" width="60"/>
   </a>
 </p>
 
